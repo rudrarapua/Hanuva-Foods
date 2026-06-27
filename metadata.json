@@ -1,0 +1,6 @@
+{
+  "name": "HANUVA Cookies and Buscuits",
+  "description": "Premium B2B Confectionery Exporter | High-quality, ethically baked cookies, butter biscuits, healthy oat bites, and traditional recipes with 100% traceable export quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
